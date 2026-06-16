@@ -33,6 +33,4 @@ I send small fixes to tools I run in production. A few that merged:
 
 ## Reach me
 
-Open to senior backend and platform engineering roles.
-
 [kimaswaemma36@gmail.com](mailto:kimaswaemma36@gmail.com) · [LinkedIn](https://linkedin.com/in/kimaswa-emmanuel-yusufu) · [GitHub](https://github.com/emmayusufu)
