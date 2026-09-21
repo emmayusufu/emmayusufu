@@ -1,10 +1,10 @@
 # Emmanuel Yusufu Kimaswa
 
-Full-stack and platform engineer in Kampala, Uganda. I work mostly on backends, payments, and the Kubernetes and cloud infrastructure around them.
+Senior Software Engineer at [Kubbly](https://kubbly.com/), working across backend systems, payments, AI-powered commerce, and the infrastructure that runs them.
 
-Right now I run [Outlyz](https://outlyz.com/), a multi-tenant SaaS for distribution businesses. It's live with paying water, LPG, and brewery keg distributors. I built the EFRIS tax-compliance integration with the Uganda Revenue Authority, an offline-first point of sale on event sourcing, and a deposit ledger that tracks every refillable container by serial number.
+Before Kubbly, I spent the last year building ordering and distribution software for businesses in Uganda, including offline-first point of sale systems, EFRIS tax-compliance integrations, event-sourced workflows, and payment infrastructure.
 
-Before that I led a 9-engineer team at BPOSeats through a Vue and build-tooling migration, and I was the founding engineer at Afriven, where I ran the GKE platform, Terraform, and zero-trust networking. CKAD and JSNAD certified.
+Previously, I led a 9-engineer team at BPOSeats through a Vue and build-tooling migration, and was the founding engineer at Afriven, where I ran the GKE platform, Terraform, and zero-trust networking. CKAD and JSNAD certified.
 
 ## Things I've built
 
