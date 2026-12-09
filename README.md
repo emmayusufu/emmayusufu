@@ -2,7 +2,7 @@
 
 Senior Software Engineer at [Kubbly](https://kubbly.com/), working across backend systems, payments, AI-powered commerce, and the infrastructure that runs them.
 
-I am a member of the Kubernetes GitHub org, and I recently finished the CNCF LFX mentorship on [resource-state-metrics](https://github.com/kubernetes-sigs/resource-state-metrics), a SIG Instrumentation subproject.
+I am a member of the Kubernetes GitHub org and the SIG Instrumentation team. I recently finished the CNCF LFX mentorship on [resource-state-metrics](https://github.com/kubernetes-sigs/resource-state-metrics), one of the SIG's subprojects.
 
 Before Kubbly, I spent the last year building ordering and distribution software for businesses in Uganda, including offline-first point of sale systems, EFRIS tax-compliance integrations, event-sourced workflows, and payment infrastructure.
 
